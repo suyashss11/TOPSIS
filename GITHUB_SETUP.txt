@@ -1,0 +1,193 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    GITHUB SETUP - STEP BY STEP GUIDE
+═══════════════════════════════════════════════════════════════════════════════
+
+Follow these steps to push your TOPSIS project to GitHub from scratch!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 1: CREATE A NEW REPOSITORY ON GITHUB
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Go to: https://github.com/new
+2. Fill in the details:
+   - Repository name: topsis-implementation (or any name you prefer)
+   - Description: "Python implementation of TOPSIS algorithm for multi-criteria decision analysis"
+   - Visibility: Public (or Private if you prefer)
+   - ❌ DO NOT initialize with README (we already have one!)
+   - ❌ DO NOT add .gitignore (we already have one!)
+   - ❌ DO NOT add license (we already have one!)
+3. Click "Create repository"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 2: INITIALIZE GIT IN YOUR LOCAL PROJECT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Open your terminal and run these commands one by one:
+
+📍 Navigate to your project directory (already there):
+   cd "/Users/suyashsrivastava/TOPSIS ASS1"
+
+📍 Initialize git repository:
+   git init
+
+📍 Check git status:
+   git status
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 3: CONFIGURE GIT (IF NOT ALREADY DONE)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Set your name and email (replace with your details):
+
+   git config --global user.name "Your Name"
+   git config --global user.email "your.email@example.com"
+
+To check your current config:
+   git config --list
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 4: ADD ALL FILES TO GIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📍 Add all files to staging:
+   git add .
+
+📍 Check what will be committed:
+   git status
+
+You should see all your files listed in green (ready to commit).
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 5: MAKE YOUR FIRST COMMIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📍 Commit with a message:
+   git commit -m "Initial commit: Complete TOPSIS implementation"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 6: CONNECT TO GITHUB REPOSITORY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Replace YOUR_USERNAME and YOUR_REPO_NAME with your actual GitHub username and 
+repository name:
+
+📍 Add remote repository:
+   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+
+For example:
+   git remote add origin https://github.com/suyashsrivastava/topsis-implementation.git
+
+📍 Verify the remote:
+   git remote -v
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 7: RENAME BRANCH TO MAIN (IF NEEDED)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GitHub uses 'main' as the default branch name:
+
+📍 Rename branch to main:
+   git branch -M main
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 8: PUSH TO GITHUB
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📍 Push your code to GitHub:
+   git push -u origin main
+
+Note: You may be prompted to authenticate:
+- If using HTTPS: Enter your GitHub username and Personal Access Token (PAT)
+- If using SSH: Make sure your SSH keys are set up
+
+To create a Personal Access Token:
+1. Go to: https://github.com/settings/tokens
+2. Click "Generate new token" → "Generate new token (classic)"
+3. Give it a name and select "repo" scope
+4. Copy the token and use it as your password
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 9: VERIFY ON GITHUB
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Go to your repository URL:
+   https://github.com/YOUR_USERNAME/YOUR_REPO_NAME
+
+You should see all your files uploaded! ✨
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+QUICK COMMAND SUMMARY (Copy & Paste Ready)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# Initialize git
+git init
+
+# Add all files
+git add .
+
+# Commit
+git commit -m "Initial commit: Complete TOPSIS implementation"
+
+# Add remote (REPLACE WITH YOUR REPO URL)
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+
+# Rename branch to main
+git branch -M main
+
+# Push to GitHub
+git push -u origin main
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BONUS: FUTURE UPDATES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+When you make changes to your code in the future:
+
+# Check what changed
+git status
+
+# Add changed files
+git add .
+
+# Commit with a message
+git commit -m "Description of your changes"
+
+# Push to GitHub
+git push
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problem: "Authentication failed"
+Solution: Use a Personal Access Token instead of password
+         Generate at: https://github.com/settings/tokens
+
+Problem: "Permission denied (publickey)"
+Solution: Set up SSH keys or use HTTPS instead
+         SSH Guide: https://docs.github.com/en/authentication
+
+Problem: "Repository not found"
+Solution: Check your remote URL with: git remote -v
+         Update if needed: git remote set-url origin NEW_URL
+
+Problem: "Already initialized"
+Solution: If .git folder exists, skip git init
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OPTIONAL: ADD TOPICS/TAGS TO YOUR REPO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+On your GitHub repo page, click "⚙️ Settings" (gear icon near About section)
+Add topics/tags:
+   python, topsis, decision-analysis, multi-criteria, algorithm,
+   machine-learning, data-science, command-line
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✨ DONE! Your TOPSIS project is now on GitHub! ✨
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Share your repo link:
+https://github.com/YOUR_USERNAME/YOUR_REPO_NAME
+
+═══════════════════════════════════════════════════════════════════════════════
